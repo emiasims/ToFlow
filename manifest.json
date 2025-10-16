@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Send to API",
+  "version": "1.0.0",
+  "description": "This extension is a secure and configurable tool that lets you capture the visible text content of any webpage and send it to an API endpoint (a \"webhook\") that you've set up.",
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "alarms"
+  ],
+  "host_permissions": []
+}
