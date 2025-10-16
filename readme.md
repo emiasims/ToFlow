@@ -5,3 +5,10 @@ It captures the current _visible content_ of the page, which is useful for sendi
 The API key storage is not super secure, so don't use this for anything sensitive. I use it for langflow
 
 The options page allows you to set the webhook URL and an optional API key.
+
+### Installation
+
+1. Clone or download this repository.
+2. Open Chrome and go to `chrome://extensions/`.
+3. Enable "Developer mode" using the toggle in the top right corner.
+4. Click on "Load unpacked" and select the directory where you cloned or downloaded this repository.
